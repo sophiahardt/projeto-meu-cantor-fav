@@ -61,7 +61,10 @@
     
     <h2>Biografia</h2>
     <p>Rita Lee (1947–2023) foi uma cantora, compositora e multi-instrumentista paulistana, aclamada como a "Rainha do Rock Brasileiro" e ícone da liberdade. <br> Ganhou fama nos anos 60 com Os Mutantes, grupo tropicalista, e solidificou uma carreira solo de sucesso com hits como "Ovelha Negra" e "Lança Perfume". Com mais de 55 milhões de discos vendidos, foi a artista feminina mais bem-sucedida do país.</p>
-    <h3>Minha primeira página HTML</h3>
+    <h3>Músicas de Rita Lee:</h3>
+    <a> href="https://www.youtube.com/watch?v=LxC7luOOBBc" target="_blank" Erva Venenosa</a>
+    <a> href="https://www.youtube.com/watch?v=zFIqVUrh3zw" target="_blank" Lança Perfume</a>
+    <a> href="https://www.youtube.com/watch?v=32L_EJpg4Lw" target="_blank" Mania de você</a>
     <h4>Minha primeira página HTML</h4>
     <h5>Minha primeira página HTML</h5>
     <h6>Minha primeira página HTML</h6>
