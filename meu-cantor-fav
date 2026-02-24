@@ -57,9 +57,10 @@
 
 <body>
     <!-- Aqui vai a parte visível do website. -->
-    <h1>Minha primeira página HTML</h1>
+    <h1>Rita Lee</h1>
     
-    <h2>Minha primeira página HTML</h2>
+    <h2>Biografia</h2>
+    <p>Rita Lee (1947–2023) foi uma cantora, compositora e multi-instrumentista paulistana, aclamada como a "Rainha do Rock Brasileiro" e ícone da liberdade. <br> Ganhou fama nos anos 60 com Os Mutantes, grupo tropicalista, e solidificou uma carreira solo de sucesso com hits como "Ovelha Negra" e "Lança Perfume". Com mais de 55 milhões de discos vendidos, foi a artista feminina mais bem-sucedida do país.</p>
     <h3>Minha primeira página HTML</h3>
     <h4>Minha primeira página HTML</h4>
     <h5>Minha primeira página HTML</h5>
