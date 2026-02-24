@@ -112,25 +112,8 @@
         Vai sumir<br>
     </p>
     <img src="0x1900-000000-80-0-0.jpg" alt="Foto Album Rita Lee">
-    <h5>Minha primeira página HTML</h5>
+    <h5>Frase marcante de Rita Lee:</h5>
     <h6>Minha primeira página HTML</h6>
-    
-    <p>Esse é um exemplo de parágrafo. Falando do Justin Bieber</p>
-    
-    <!-- Link para YouTube -->
-    <br>
-    <a href="https://www.youtube.com/" target="_blank">
-        Meu canal favorito no YouTube
-    </a>
-    
-    <!-- Instagram usando address -->
-    <address>
-        Meu Instagram:
-        <a href="https://www.instagram.com/" target="_blank">
-            @seuusuario
-        </a>
-    </address>
-    
-        <img src="cachorro.jpg" width="350">
+
     </body>
 </html
